@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+server.py
+fb_groups_finder.egg-info/PKG-INFO
+fb_groups_finder.egg-info/SOURCES.txt
+fb_groups_finder.egg-info/dependency_links.txt
+fb_groups_finder.egg-info/requires.txt
+fb_groups_finder.egg-info/top_level.txt

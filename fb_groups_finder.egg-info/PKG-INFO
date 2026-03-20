@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: fb-groups-finder
+Version: 0.1.0
+Summary: MCP server to search Facebook Groups for UT Austin subletting
+Requires-Python: >=3.10
+Requires-Dist: fastmcp>=2.0.0
+Requires-Dist: playwright>=1.40.0
+Requires-Dist: beautifulsoup4>=4.12.0
